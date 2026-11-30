@@ -6,6 +6,7 @@ using System.Windows.Media;
 using System.Windows.Shapes;
 using ClipHawk.Models;
 using ClipHawk.Services;
+using Track = ClipHawk.Models.Track;
 
 namespace ClipHawk.Views;
 
